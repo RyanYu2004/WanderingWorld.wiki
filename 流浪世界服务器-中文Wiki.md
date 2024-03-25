@@ -2,3 +2,4 @@
 ## 欢迎
 
 ![屏幕截图 2022-12-16 225118](https://github.com/RyanYu2004/WanderingWorld/assets/142582871/1725c1a9-9b9b-4022-8317-79edac29cfbc)
+1. ；；；；
