@@ -4,13 +4,13 @@
 
 ***
 
-![屏幕截图 2022-12-16 225118](https://github.com/RyanYu2004/WanderingWorld/assets/142582871/1725c1a9-9b9b-4022-8317-79edac29cfbc)
 
 ***
 ## 建筑（时间顺序）
 > 
-### 行政大厦
+* ### 行政大厦
 > `id:minecraft_mansion`
+![2022-10-24_14 06 11](https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7)
 
 
 
