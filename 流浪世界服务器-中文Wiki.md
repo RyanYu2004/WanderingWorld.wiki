@@ -11,7 +11,7 @@
 ![2022-10-24_14 06 11](https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7)
 
 
-![2](https://github.com/RyanYu2004/WanderingWorld/assets/142582871/15678610-5066-4764-b142-f97a76f5b599)
+![2](https://github.com/RyanYu2004/WanderingWorld/assets/142582871/15678610-5066-4764-b142-f97a76f5b599)                       史蒂夫
 
 
 ## 自定义物品
