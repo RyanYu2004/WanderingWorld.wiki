@@ -11,7 +11,7 @@
 
 <img src="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" width="400px" alt="描述文字">
 
-fdffgdfgfd<p style="font-family: 'Courier New', Courier, monospace; font-size: 18px;dasd">山东省地方ssssdwdw
+<p style="font-family: 'Courier New', Courier, monospace; font-size: 18px;">
 
 ## 自定义物品
 > 
