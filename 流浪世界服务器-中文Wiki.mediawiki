@@ -1,0 +1,25 @@
+# ![59f97cd930513ca5247bf7b156aae651](https://github.com/RyanYu2004/WanderingWorld/assets/142582871/e5d19591-5bf2-4c31-ab96-b34d17fcbf05)   欢迎进入流浪的世界
+
+> 上图为本服务器所使用的图标。
+
+***
+
+![屏幕截图 2022-12-16 225118](https://github.com/RyanYu2004/WanderingWorld/assets/142582871/1725c1a9-9b9b-4022-8317-79edac29cfbc)
+
+***
+## 建筑（时间顺序）
+> 
+* {{FrontPageLink|id=compass|Minecraft Wiki:社区专页|社区专页}}
+* {{FrontPageLink|id=painting|Minecraft Wiki:管理员告示板|管理员告示板}}
+* {{FrontPageLink|id=sign|Minecraft Wiki:Wiki条例|Wiki条例}}
+* {{FrontPageLink|id=clock|Special:最近更改|最近更改}}
+* {{FrontPageLink|id=oak-door|Special:创建账户|创建账户}}
+* {{FrontPageLink|id=iron-pickaxe|Help:帮助目录|帮助文档目录}}
+* {{FrontPageLink|id=book-and-quill|Help:如何帮助|如何帮助改进}}
+* {{FrontPageLink|id=nether-star|Special:最新页面|最新页面}}
+
+
+
+
+## 自定义物品
+> 
