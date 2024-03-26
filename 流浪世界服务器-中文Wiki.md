@@ -9,7 +9,8 @@
 ***
 ## 建筑（时间顺序）
 > 
-### 行政大厦`minecraft_mansion`
+### 行政大厦
+> `id:minecraft_mansion`
 
 
 
