@@ -8,7 +8,7 @@
 * ### 行政大厦
  _（在建）_ id:`minecraft_mansion`     
 好的  
-<a href="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" onclick="window.open(this.href); return false;">
+<a href="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" target="_blank">
   <img src="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" width="400px" alt="描述文字">
 </a>
 
