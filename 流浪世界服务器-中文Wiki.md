@@ -7,12 +7,11 @@
 > 
 * ### 行政大厦
  _（在建）_ id:`minecraft_mansion`     
-好的
-![2022-10-24_14 06 11](https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7)
+好的  
 
+<img src="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" width="400px" alt="描述文字">
 
-![2](https://github.com/RyanYu2004/WanderingWorld/assets/142582871/15678610-5066-4764-b142-f97a76f5b599)
-
+fdffgdfgfd<p style="font-family: 'Courier New', Courier, monospace; font-size: 18px;dasd">山东省地方ssssdwdw
 
 ## 自定义物品
 > 
