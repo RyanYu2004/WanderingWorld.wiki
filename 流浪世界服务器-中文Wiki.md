@@ -8,6 +8,7 @@
 * ### 行政大厦
 > _（在建）_
 > id:`minecraft_mansion`
+好的
 ![2022-10-24_14 06 11](https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7)
 
 
