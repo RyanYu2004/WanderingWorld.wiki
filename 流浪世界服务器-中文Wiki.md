@@ -5,7 +5,7 @@
 ***
 ## 建筑（时间顺序）
 > 
-* ### 行政大厦____（在建）____
+* ### 行政大厦_（在建）_
 > id:`minecraft_mansion`
 ![2022-10-24_14 06 11](https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7)
 
