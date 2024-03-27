@@ -37,7 +37,8 @@
 
 ## 自定义物品
 > 
-
+* ## 食物
+  * ### [番茄酱](https://github.com/RyanYu2004/WanderingWorld/wiki/番茄酱)
 
 Column 1   | Column 2     | Column 3
 ---------- | ------------ | ----------
