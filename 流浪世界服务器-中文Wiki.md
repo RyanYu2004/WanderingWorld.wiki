@@ -11,8 +11,18 @@
   * ### [音乐厅](https://github.com/RyanYu2004/WanderingWorld/wiki/音乐厅)
   * ### [Pixel试验楼](https://github.com/RyanYu2004/WanderingWorld/wiki/Pixel试验楼)
   * ### [科技大厦](https://github.com/RyanYu2004/WanderingWorld/wiki/科技大厦)
+  * ### [物品交换与存储中心](https://github.com/RyanYu2004/WanderingWorld/wiki/物品交换与存储中心)
+  * ### [行政大厦](https://github.com/RyanYu2004/WanderingWorld/wiki/行政大厦)
   * ### [树屋](https://github.com/RyanYu2004/WanderingWorld/wiki/树屋)
   * ### [马厩](https://github.com/RyanYu2004/WanderingWorld/wiki/马厩)
+  * ### [湖·银行](https://github.com/RyanYu2004/WanderingWorld/wiki/湖·银行)
+  * ### [和风小屋](https://github.com/RyanYu2004/WanderingWorld/wiki/和风小屋)
+  * ### [植物加工与染料工艺基地](https://github.com/RyanYu2004/WanderingWorld/wiki/植物加工与染料工艺基地)
+  * ### [Misakaの小屋](https://github.com/RyanYu2004/WanderingWorld/wiki/Misakaの小屋)
+  * ### [商业广场](https://github.com/RyanYu2004/WanderingWorld/wiki/商业广场)
+  * ### [图书馆花园](https://github.com/RyanYu2004/WanderingWorld/wiki/图书馆花园)
+  * ### [麦当劳](https://github.com/RyanYu2004/WanderingWorld/wiki/麦当劳)
+
 
 
 
