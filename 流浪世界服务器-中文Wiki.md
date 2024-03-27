@@ -29,8 +29,3 @@ Column 1   | Column 2     | Column 3
 ---------- | ------------ | ----------
 Cell 1-1   | Cell 2-1     | Cell 3-1
 <a href="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" target="_blank"><img src="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" width="400px" alt="行政大厦一楼休息区" title="点击查看原图"></a>|<a href="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" target="_blank"><img src="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" width="400px" alt="行政大厦一楼休息区" title="点击查看原图"></a> | <a href="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" target="_blank"><img src="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" width="400px" alt="行政大厦一楼休息区" title="点击查看原图"></a>
-
-
-
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<script src="https://cdn.jsdelivr.net/jquery.tablesorter/2.31.3/js/jquery.tablesorter.min.js"></script>
