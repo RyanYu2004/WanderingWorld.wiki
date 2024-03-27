@@ -6,7 +6,7 @@
 ## 建筑/场所（按起建时间顺序）
 > 
 * ## [内环](https://github.com/RyanYu2004/WanderingWorld/wiki/内环)及以内
-  * ### [<a href="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" target="_blank"><img src="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" width="25px" alt="行政大厦一楼休息区" title="点击查看原图"></a> 梦开始的地方](https://github.com/RyanYu2004/WanderingWorld/wiki/梦开始的地方)
+  * ### <a href="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" target="_blank"><img src="https://github.com/RyanYu2004/WanderingWorld/assets/142582871/ba1ca998-40f5-438d-acfc-b196567ce5e7" width="25px" alt="行政大厦一楼休息区" title="点击查看原图"></a> [梦开始的地方](https://github.com/RyanYu2004/WanderingWorld/wiki/梦开始的地方)
   * ### [自动化农作物基地](https://github.com/RyanYu2004/WanderingWorld/wiki/自动化农作物基地)
   * ### [音乐厅](https://github.com/RyanYu2004/WanderingWorld/wiki/音乐厅)
   * ### [Pixel试验楼](https://github.com/RyanYu2004/WanderingWorld/wiki/Pixel试验楼)
