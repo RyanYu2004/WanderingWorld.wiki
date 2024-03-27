@@ -16,3 +16,16 @@ id:`minecraft_mansion`
 ## 自定义物品
 > 
 
+<div>
+  <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+  <div id="plotly-chart"></div>
+  <script>
+    var data = [{
+      x: [1, 2, 3, 4, 5],
+      y: [1, 3, 2, 4, 5],
+      type: 'scatter'
+    }];
+
+    Plotly.newPlot('plotly-chart', data);
+  </script>
+</div>
