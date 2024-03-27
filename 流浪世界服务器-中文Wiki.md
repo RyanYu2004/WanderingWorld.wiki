@@ -3,9 +3,14 @@
 > 上图为本服务器所使用的图标。
 
 ***
-## 建筑（时间顺序）
+## 建筑/场所（按起建时间顺序）
 > 
-* ### [行政大厦](https://github.com/RyanYu2004/WanderingWorld/wiki/行政大厦)
+* ### 城区
+  * #### [梦开始的地方](https://github.com/RyanYu2004/WanderingWorld/wiki/梦开始的地方)
+  * #### [音乐厅](https://github.com/RyanYu2004/WanderingWorld/wiki/音乐厅)
+  * #### [Pixel试验楼](https://github.com/RyanYu2004/WanderingWorld/wiki/Pixel试验楼)
+  * #### [物品交换与存储中心](https://github.com/RyanYu2004/WanderingWorld/wiki/物品交换与存储中心)
+  * #### [物品交换与存储中心](https://github.com/RyanYu2004/WanderingWorld/wiki/物品交换与存储中心)
 
 
 
