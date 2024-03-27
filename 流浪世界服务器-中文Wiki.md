@@ -16,14 +16,6 @@ id:`minecraft_mansion`
 ## 自定义物品
 > 
 
-<script src="path/to/tablesorter.js"></script>
-<div id="your-table-id">
-  | Column 1 | Column 2 | Column 3 |
-  | -------- | -------- | -------- |
-  | Cell 1-1 | Cell 2-1 | Cell 3-1 |
-  | Cell 1-2 | Cell 2-2 | Cell 3-2 |
-</div>
-<script src="path/to/tablesorter.js"></script>
 
 Column 1   | Column 2     | Column 3
 ---------- | ------------ | ----------
