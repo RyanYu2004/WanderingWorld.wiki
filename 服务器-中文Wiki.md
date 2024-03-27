@@ -5,13 +5,16 @@
 ***
 ## 建筑/场所（按起建时间顺序）
 > 
-* ### 城区
-  * #### [梦开始的地方](https://github.com/RyanYu2004/WanderingWorld/wiki/梦开始的地方)
-  * #### [音乐厅](https://github.com/RyanYu2004/WanderingWorld/wiki/音乐厅)
-  * #### [Pixel试验楼](https://github.com/RyanYu2004/WanderingWorld/wiki/Pixel试验楼)
-  * #### [物品交换与存储中心](https://github.com/RyanYu2004/WanderingWorld/wiki/物品交换与存储中心)
-  * #### [物品交换与存储中心](https://github.com/RyanYu2004/WanderingWorld/wiki/物品交换与存储中心)
+* ## [内环](https://github.com/RyanYu2004/WanderingWorld/wiki/内环)及以内
+  * ### [梦开始的地方](https://github.com/RyanYu2004/WanderingWorld/wiki/梦开始的地方)
+  * ### [音乐厅](https://github.com/RyanYu2004/WanderingWorld/wiki/音乐厅)
+  * ### [Pixel试验楼](https://github.com/RyanYu2004/WanderingWorld/wiki/Pixel试验楼)
+  * ### [马厩](https://github.com/RyanYu2004/WanderingWorld/wiki/马厩)
+  * ### [树屋](https://github.com/RyanYu2004/WanderingWorld/wiki/树屋)
+  * ### [物品交换与存储中心](https://github.com/RyanYu2004/WanderingWorld/wiki/物品交换与存储中心)
 
+
+***
 
 
 
