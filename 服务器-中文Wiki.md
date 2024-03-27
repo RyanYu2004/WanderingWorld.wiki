@@ -7,11 +7,13 @@
 > 
 * ## [内环](https://github.com/RyanYu2004/WanderingWorld/wiki/内环)及以内
   * ### [梦开始的地方](https://github.com/RyanYu2004/WanderingWorld/wiki/梦开始的地方)
+  * ### [自动化农作物基地](https://github.com/RyanYu2004/WanderingWorld/wiki/自动化农作物基地)
   * ### [音乐厅](https://github.com/RyanYu2004/WanderingWorld/wiki/音乐厅)
   * ### [Pixel试验楼](https://github.com/RyanYu2004/WanderingWorld/wiki/Pixel试验楼)
-  * ### [马厩](https://github.com/RyanYu2004/WanderingWorld/wiki/马厩)
+  * ### [科技大厦](https://github.com/RyanYu2004/WanderingWorld/wiki/科技大厦)
   * ### [树屋](https://github.com/RyanYu2004/WanderingWorld/wiki/树屋)
-  * ### [物品交换与存储中心](https://github.com/RyanYu2004/WanderingWorld/wiki/物品交换与存储中心)
+  * ### [马厩](https://github.com/RyanYu2004/WanderingWorld/wiki/马厩)
+
 
 
 ***
