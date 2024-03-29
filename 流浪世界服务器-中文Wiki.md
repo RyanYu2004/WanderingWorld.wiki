@@ -1,5 +1,5 @@
-# ![59f97cd930513ca5247bf7b156aae651](https://github.com/RyanYu2004/WanderingWorld/assets/142582871/e5d19591-5bf2-4c31-ab96-b34d17fcbf05)   欢迎进入流浪的世界
-
+# 欢迎进入流浪的世界
+# ![59f97cd930513ca5247bf7b156aae651](https://github.com/RyanYu2004/WanderingWorld/assets/142582871/e5d19591-5bf2-4c31-ab96-b34d17fcbf05)   
 > 上图为本服务器所使用的图标。
 
 ***
