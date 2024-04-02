@@ -7,4 +7,4 @@
 
 </details>
 
-![致用户的一封信.pdf](https://github.com/RyanYu2004/WanderingWorld/files/14831749/default.pdf)
+[致用户的一封信.pdf](https://github.com/RyanYu2004/WanderingWorld/files/14831749/default.pdf)
