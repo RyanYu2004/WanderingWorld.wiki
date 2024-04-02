@@ -5,3 +5,5 @@
 | 皮革头盔  | 1    | 铁制  |                |
 | 钻石胸甲  | 1    |       | 保护 IV       |
 | 弓        | 1    |       | 火焰箭         |
+
+![2](https://zh.minecraft.wiki/images/Diamond_Sword_JE2_BE2.png)
